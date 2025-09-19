@@ -7,12 +7,12 @@ import { getAuth } from "firebase/auth"
 
 // Your web app's Firebase configuration
 const firebaseConfig = {
-  apiKey: "AIzaSyBGoT3Oz20R3N--DcAL2XDCXl2P0Co1dBA",
-  authDomain: "swan-fsab-database.firebaseapp.com",
-  projectId: "swan-fsab-database",
-  storageBucket: "swan-fsab-database.firebasestorage.app",
-  messagingSenderId: "274983851311",
-  appId: "1:274983851311:web:d5c52f094082416b58bdda"
+  apiKey: "",
+  authDomain: "",
+  projectId: "",
+  storageBucket: "",
+  messagingSenderId: "",
+  appId: ""
 };
 // Initialize Firebase
 const app = initializeApp(firebaseConfig)
